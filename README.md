@@ -2,7 +2,7 @@
 
 Hi, I am Nick. 8 years in marketing, 45 projects, 15 of them from 0 to first revenue. I look at the whole business, not at 1 channel, and I talk to the customers before I touch anything.
 
-I am not a developer. When I need a tool for my own work, I decide how it should think and build it together with Claude. If it is useful, I put it here. All of them are free, open source and work without an account.
+I am not a developer. When I need a tool for my own work, I decide how it should think and build it together with Claude. If it is useful, I put it here. All of it is free and open source.
 
 <table>
 <tr>
